@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chillin Gaming Arena</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="brand" href="#home"><span class="brand-icon">🎮</span> chillin <b>ARENA</b></a>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About</a><a href="#games">Games</a>
+      <a href="#membership">Membership</a><a href="#tournaments">Tournaments</a>
+      <a href="#videos">Videos</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="tagline">WELCOME TO THE ULTIMATE GAMING EXPERIENCE</p>
+        <h1>ENTER THE <span>ARENA</span></h1>
+        <h2>PLAY. COMPETE. CONQUER.</h2>
+        <p class="intro">Discover your gaming world at Chillin Gaming Arena. Join our community, compete in tournaments, and experience gaming like never before.</p>
+        <div class="hero-actions">
+          <a class="button button-fill" href="#membership">JOIN THE ARENA</a>
+          <a class="button button-outline" href="#games">EXPLORE GAMES</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="glow-circle"><span>🎮</span></div>
+        <h3>LEVEL UP YOUR GAME</h3>
+        <p>YOUR VICTORY STARTS HERE</p>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-title">
+        <h2>ABOUT OUR ARENA</h2>
+        <p>Chillin Gaming Arena is a gaming destination created for passionate gamers. We provide an exciting environment where<br class="desktop"> players can enjoy their favorite games, connect with other gamers, and participate in competitive tournaments.</p>
+      </div>
+      <div class="features">
+        <article class="feature"><h3>🎮 &nbsp;GAMING ZONE</h3><p>Enjoy exciting gaming<br> experiences.</p></article>
+        <article class="feature"><h3>🏆 &nbsp;COMPETITIONS</h3><p>Challenge yourself in<br> tournaments.</p></article>
+        <article class="feature"><h3>👥 &nbsp;COMMUNITY</h3><p>Connect with fellow<br> gaming lovers.</p></article>
+      </div>
+    </section>
+
+    <section class="games section" id="games">
+      <div class="section-title">
+        <h2>EXPLORE OUR GAMES</h2>
+        <p>Choose your favorite game and enter the competition.</p>
+      </div>
+      <div class="game-grid">
+        <article class="game-card"><div class="game-emoji">⚔️</div><h3>ADVENTURE GAMES</h3><p>Explore new worlds and complete exciting missions.</p></article>
+        <article class="game-card"><div class="game-emoji">🏎️</div><h3>RACING GAMES</h3><p>Race against others and reach the finish line.</p></article>
+        <article class="game-card"><div class="game-emoji">⚽</div><h3>SPORTS GAMES</h3><p>Show your skills in your favorite sports.</p></article>
+        <article class="game-card"><div class="game-emoji">👾</div><h3>ARCADE GAMES</h3><p>Enjoy classic fun and quick challenges.</p></article>
+      </div>
+    </section>
+
+    <section class="membership section" id="membership">
+      <div class="section-title">
+        <h2>JOIN OUR GAMING COMMUNITY</h2>
+        <p>Register today and become a member of Chillin Arena.</p>
+      </div>
+      <form class="form-card" onsubmit="event.preventDefault(); alert('Thank you for registering with Chillin Arena!');">
+        <label for="full-name">Full Name</label>
+        <input id="full-name" type="text" placeholder="Enter your full name" required>
+        <label for="email">Email Address</label>
+        <input id="email" type="email" placeholder="Enter your email" required>
+        <label for="phone">Phone Number</label>
+        <input id="phone" type="tel" placeholder="Enter your phone number" required>
+        <label for="favorite-game">Choose Your Favorite Game</label>
+        <select id="favorite-game" required><option value="">Select a game</option><option>Adventure Games</option><option>Racing Games</option><option>Sports Games</option><option>Arcade Games</option></select>
+        <label for="membership-type">Membership Type</label>
+        <select id="membership-type" required><option value="">Select membership</option><option>Basic Membership</option><option>Premium Membership</option><option>Pro Membership</option></select>
+        <button class="button button-fill" type="submit">REGISTER NOW</button>
+      </form>
+    </section>
+
+    <section class="tournaments section" id="tournaments">
+      <div class="section-title">
+        <h2>JOIN OUR TOURNAMENTS</h2>
+        <p>Show your skills, compete with other players, and become an arena champion.</p>
+      </div>
+      <form class="tournament-card" onsubmit="event.preventDefault(); alert('Your tournament interest has been submitted!');">
+        <h3>🏆 &nbsp;GAMING CHAMPIONSHIP</h3>
+        <p>Join our gaming competitions and test your skills.</p>
+        <input type="text" placeholder="Enter your player name" required>
+        <input type="email" placeholder="Enter your email" required>
+        <select required><option value="">Select tournament</option><option>Adventure Games</option><option>Racing Championship</option><option>Sports Tournament</option><option>Arcade Challenge</option></select>
+        <button class="button button-fill" type="submit">ENROLL NOW</button>
+      </form>
+    </section>
+
+    <section class="videos section" id="videos">
+      <div class="section-title">
+        <h2>WATCH OUR GAMING WORLD</h2>
+        <p>Explore gaming highlights, tournaments, gameplay and entertainment.</p>
+      </div>
+      <div class="video-card">
+        <div class="play-icon">▶</div>
+        <h3>Chillin GAMING VIDEOS</h3>
+        <p>Discover exciting gaming content on YouTube.</p>
+        <a class="youtube-button" href="https://www.youtube.com/" target="_blank" rel="noopener">WATCH ON YOUTUBE</a>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-title">
+        <h2>CONTACT OUR ARENA</h2>
+        <p>Want to join us? Get in touch!</p>
+      </div>
+      <div class="contact-info">
+        <p>📧 &nbsp;Email: info@Chillinarena.com</p>
+        <p>📞 &nbsp;Phone: +92 300 1234567</p>
+        <p>📍 &nbsp;Location: Pakistan</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h2>🎮 &nbsp;Chillin <span>GAMING ARENA</span></h2>
+    <p class="slogan">PLAY YOUR GAME. CREATE YOUR LEGACY.</p>
+    <div class="footer-line"></div>
+    <p class="copyright">© 2026 Chillin Gaming Arena. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
